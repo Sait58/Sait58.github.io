@@ -111,3 +111,8 @@ h3{font-size:clamp(24px,3vw,35px);line-height:1.12;letter-spacing:-.035em;margin
 #post-search:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
 #search-status{min-height:1.5em;color:var(--soft);font-size:13px}
 .story-card[hidden]{display:none}
+
+/* Preserve the full portrait artwork, including title text, in reel and guide cards. */
+.story-card>img.reel-cover{display:block;width:100%;height:clamp(170px,36vw,248px);aspect-ratio:auto;object-fit:contain;object-position:center;background:var(--wash,#f6f1e9)}
+.reel-article-photo{margin:0 auto 1.6rem;max-width:360px}
+.reel-article-photo>img{display:block;width:100%;height:auto;border-radius:4px}
