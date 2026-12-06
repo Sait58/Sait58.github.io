@@ -12,6 +12,6 @@
       card.hidden = !matches;
       if (matches) count++;
     }
-    status.textContent = query ? count + ' yazı bulundu.' : '';
+    status.textContent = query ? count + ' sonuç bulundu.' : '';
   });
 })();
